@@ -1,0 +1,616 @@
+/* Navbar */
+.navbar {
+background-color: #1e3a8a;
+padding: 15px 35px;
+border-radius: 10px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-bottom: 35px;
+}
+
+.navbar .logo {
+color: white;
+margin: 0;
+font-size: 23px;
+}
+
+.nav-links {
+display: flex;
+align-items: center;
+gap: 30px;
+}
+
+.nav-links a {
+color: white;
+text-decoration: none;
+font-weight: bold;
+padding: 10px 15px;
+border-radius: 6px;
+}
+
+.nav-links a:hover {
+background-color: #2563eb;
+}
+
+/* Home Page */
+.home {
+background-color: white;
+padding: 55px 30px;
+border-radius: 15px;
+text-align: center;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.home h1 {
+font-size: 34px;
+margin-bottom: 20px;
+}
+
+.home > p {
+max-width: 650px;
+margin: 0 auto;
+color: #64748b;
+font-size: 17px;
+}
+
+/* Home Buttons */
+.home-buttons {
+display: flex;
+justify-content: center;
+gap: 20px;
+margin: 30px 0;
+}
+
+.home-buttons a {
+background-color: #1e40af;
+color: white;
+padding: 12px 22px;
+border-radius: 7px;
+text-decoration: none;
+}
+
+.home-buttons a:hover {
+background-color: #2563eb;
+}
+
+/* Home Information Cards */
+.home-info {
+display: flex;
+gap: 20px;
+margin-top: 45px;
+}
+
+.home-info div {
+flex: 1;
+background-color: #eff6ff;
+padding: 20px;
+border-radius: 10px;
+}
+
+.home-info h3 {
+color: #1e40af;
+}
+
+.home-info p {
+color: #64748b;
+}
+
+/* Student and other page headings */
+h2 {
+text-align: center;
+}
+
+/* Mobile View */
+@media (max-width: 650px) {
+.navbar {
+flex-direction: column;
+gap: 15px;
+}
+
+.nav-links {
+flex-wrap: wrap;
+justify-content: center;
+gap: 8px;
+}
+
+.home-info {
+flex-direction: column;
+}
+
+.home h1 {
+font-size: 25px;
+}
+
+.home-buttons {
+flex-direction: column;
+align-items: center;
+}
+}
+
+
+
+/* Student Page */
+.student-page {
+  text-align: center;
+  padding: 30px;
+  background: #f1f5f9;
+}
+
+.student-form-container {
+  max-width: 750px;
+  margin: auto;
+}
+
+.student-form-container h1 {
+  color: #1e3a8a;
+  font-size: 30px;
+}
+
+.student-form-container p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.student-form {
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.student-form h2 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 25px;
+}
+
+.student-form label {
+  display: block;
+  margin: 15px 0 8px;
+}
+
+.student-form select,
+.student-form textarea {
+  width: 100%;
+  padding: 12px;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+}
+
+.student-form textarea {
+  height: 120px;
+  resize: none;
+}
+
+.student-form button {
+  width: 100%;
+  padding: 13px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .student-form {
+    padding: 15px;
+  }
+}
+
+/* Track Complaint Page */
+.track-page {
+max-width: 750px;
+margin: 0 auto;
+text-align: center;
+}
+
+.track-form {
+max-width: 500px;
+margin: 25px auto;
+}
+
+.track-card {
+background-color: white;
+max-width: 500px;
+margin: 20px auto;
+padding: 25px;
+border-radius: 12px;
+text-align: left;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+/* ////////////////////////////////////////////// */
+/* Admin Page */
+.admin-page {
+max-width: 1100px;
+margin: 30px auto;
+padding: 20px;
+text-align: center;
+}
+
+/* Admin Login Form */
+.admin-login {
+max-width: 400px;
+margin: 50px auto;
+padding: 30px;
+background: white;
+border-radius: 10px;
+box-shadow: 0 2px 10px #ccc;
+}
+
+.admin-login input {
+width: 100%;
+padding: 12px;
+margin: 10px 0;
+box-sizing: border-box;
+}
+
+.admin-login button {
+width: 100%;
+padding: 12px;
+background: #1e40af;
+color: white;
+border: 0;
+cursor: pointer;
+}
+
+/* Admin Dashboard Header */
+.admin-header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.admin-header button {
+padding: 10px 20px;
+background: #dc2626;
+color: white;
+border: 0;
+cursor: pointer;
+}
+
+/* Dashboard Summary */
+.admin-summary {
+display: flex;
+gap: 15px;
+margin: 25px 0;
+}
+
+.admin-summary div {
+flex: 1;
+padding: 20px;
+background: #dbeafe;
+border-radius: 8px;
+}
+
+/* Search and Filter */
+.admin-controls {
+display: flex;
+gap: 15px;
+margin: 20px 0;
+}
+
+.admin-controls input,
+.admin-controls select {
+padding: 12px;
+}
+
+/* Complaint Cards */
+
+/* Complaints Table */
+.complaints-table-container {
+width: 100%;
+overflow-x: auto;
+margin-top: 25px;
+}
+
+.complaints-table {
+width: 100%;
+border-collapse: separate;
+border-spacing: 6px;
+text-align: left;
+}
+
+.complaints-table th {
+background: #dbeafe;
+color: #1e3a8a;
+padding: 14px;
+border-radius: 5px;
+}
+
+.complaints-table td {
+background: #ffffff;
+padding: 14px;
+border: 1px solid #e2e8f0;
+border-radius: 5px;
+color: #334155;
+}
+
+.complaints-table tbody tr:hover td {
+background: #f0f7ff;
+}
+
+/* Status Colors */
+.status-badge {
+display: inline-block;
+padding: 7px 12px;
+border-radius: 5px;
+font-size: 12px;
+font-weight: bold;
+}
+
+.status-badge.pending {
+background: #fef3c7;
+color: #92400e;
+}
+
+.status-badge.in-progress {
+background: #dbeafe;
+color: #1e40af;
+}
+
+.status-badge.resolved {
+background: #dcfce7;
+color: #166534;
+}
+
+/* Actions */
+.table-actions {
+display: flex;
+flex-wrap: wrap;
+gap: 7px;
+}
+
+.table-actions select {
+padding: 8px;
+border: 1px solid #cbd5e1;
+border-radius: 5px;
+}
+
+.delete-btn {
+padding: 8px 12px;
+background: #fee2e2;
+color: #b91c1c;
+border: 1px solid #fecaca;
+border-radius: 5px;
+cursor: pointer;
+}
+
+.delete-btn:hover {
+background: #fecaca;
+}
+
+/* Track Complaint Page */
+.track-page {
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.track-page h1 {
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.track-page p {
+  color: #64748b;
+}
+
+/* Search Form */
+.track-form {
+  max-width: 450px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px #ddd;
+}
+
+.track-form input {
+  width: 100%;
+  padding: 12px;
+  box-sizing: border-box;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.track-form button {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Complaint Details */
+.track-card {
+  background: white;
+  max-width: 450px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 2px 10px #ddd;
+}
+
+.track-card h3 {
+  color: #2563eb;
+}
+
+.no-complaint {
+  color: red !important;
+}
+
+/* Mobile Screen */
+@media (max-width: 600px) {
+.admin-summary,
+.admin-controls {
+flex-direction: column;
+}
+
+.admin-header {
+flex-direction: column;
+}
+}
+
+
+/* ///////////////////////////// */
+
+
+/* Responsive Design */
+@media (max-width: 600px) {
+.student-form,
+.track-form {
+padding: 20px;
+}
+
+.admin-card,
+.track-card {
+margin: 15px 5px;
+}
+}
+
+
+
+
+
+/* Common Register and Login Design */
+
+.auth-page {
+min-height: 80vh;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 30px 15px;
+background: #f8fafc;
+}
+
+.auth-card {
+width: 100%;
+max-width: 400px;
+background: white;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+text-align: center;
+}
+
+.auth-card h1 {
+margin-bottom: 25px;
+color: #1e293b;
+}
+
+.auth-card input {
+width: 100%;
+padding: 12px;
+margin-bottom: 15px;
+border: 1px solid #cbd5e1;
+border-radius: 6px;
+box-sizing: border-box;
+outline: none;
+}
+
+.auth-card input:focus {
+border-color: #2563eb;
+}
+
+.auth-card button {
+width: 100%;
+padding: 12px;
+background: #2563eb;
+color: white;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+font-size: 16px;
+}
+
+.auth-card button:hover {
+background: #1d4ed8;
+}
+
+/* Student Dashboard */
+
+.dashboard-container {
+min-height: 80vh;
+display: flex;
+justify-content: center;
+align-items: center;
+position: relative;
+padding: 30px 15px;
+background: #f8fafc;
+}
+
+.dashboard-card {
+width: 100%;
+max-width: 600px;
+background: white;
+padding: 30px;
+border-radius: 10px;
+text-align: center;
+box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-card h1 {
+color: #1e293b;
+margin-bottom: 20px;
+}
+
+.dashboard-card h2 {
+color: #334155;
+}
+
+.student-details {
+margin: 25px 0;
+line-height: 1.8;
+}
+
+.complaint-card {
+background: #f1f5f9;
+padding: 15px;
+margin-top: 15px;
+border-radius: 8px;
+text-align: center;
+}
+
+.logout-btn {
+position: absolute;
+top: 20px;
+right: 25px;
+padding: 10px 20px;
+border: none;
+border-radius: 5px;
+background: #dc2626;
+color: white;
+cursor: pointer;
+}
+
+.logout-btn:hover {
+background: #b91c1c;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+.auth-card,
+.dashboard-card {
+padding: 20px;
+}
+
+.logout-btn {
+top: 10px;
+right: 10px;
+}
+
+.dashboard-container {
+padding-top: 65px;
+}
+}
+/* //////////////////////////////////////////// */
