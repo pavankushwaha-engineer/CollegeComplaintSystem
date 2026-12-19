@@ -11,6 +11,15 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+app.use(async (req, res, next) => {
+    try {
+        await connectDB();
+        next();
+    } catch (error) {
+        res.status(500).json({ message: "Database connection failed" });
+    }
+});
+
 app.use("/api/complaints", complaintRoutes);
 app.use("/api/students", studentRoutes);
 
@@ -20,21 +29,14 @@ app.get("/", (req, res) => {
 
 const PORT = process.env.PORT || 8000;
 
-const startServer = async () => {
-    try {
-        await connectDB();
+if (!process.env.VERCEL) {
+    app.listen(PORT, () => {
+        console.log(`Server running on port ${PORT}`);
+    });
+}
+// this is added just now 
 
-        app.listen(PORT, () => {
-            console.log(`Server running on port ${PORT}`);
-        });
-
-    } catch (error) {
-        console.log("Local database connection failed");
-    }
-};
-
-startServer();
-
+module.exports = app;
 
 
 // const express = require("express");
