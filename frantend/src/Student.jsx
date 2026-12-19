@@ -7,7 +7,7 @@ const [description, setDescription] = useState("");
 
 
 
-const API = "https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app//api/complaints"; 
+const API = "https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app/api/complaints"; 
 
 
 const submitComplaint = async (e) => {

@@ -16,8 +16,8 @@ e.preventDefault();
 try {
   const response = await fetch(
 
-    // "https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app//api/students/register",
-"https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app//api/students/register",    {
+    // "https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app/api/students/register",
+"https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app/api/students/register",    {
 
       method: "POST",
       headers: {

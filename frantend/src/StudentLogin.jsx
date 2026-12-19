@@ -11,6 +11,7 @@ function StudentLogin() {
     e.preventDefault();
 
     const response = await fetch(
+      https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app/
       "https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app/api/students/login",
       {
         method: "POST",
@@ -85,8 +86,8 @@ export default StudentLogin;
 
 //     const response = await fetch(
 
-//       // "https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app//api/students/login"
-//      "https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app//api/students/login"      ,
+//       // "https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app/api/students/login"
+//      "https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app/api/students/login"      ,
 // 
 //       {
 //         method: "POST",
