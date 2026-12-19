@@ -11,7 +11,8 @@ function StudentDashboard() {
 
   const [complaints, setComplaints] = useState([]);
 
-  const API = "http://localhost:8000/api/complaints/my";
+
+  const API = "https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app//api/complaints";
 
   // Get student's complaints
   const getMyComplaints = async () => {
@@ -127,6 +128,10 @@ export default StudentDashboard;
 //   const student = JSON.parse(localStorage.getItem("student"));
 //   const [complaints, setComplaints] = useState([]);
 
+
+//   // const API = "https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app//api/complaints/my";
+//   const API = "https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app//api/complaints";
+//   // Get student's complaints
 //   const getMyComplaints = async () => {
 //     const token = localStorage.getItem("studentToken");
 

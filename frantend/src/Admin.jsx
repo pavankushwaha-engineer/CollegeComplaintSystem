@@ -19,7 +19,8 @@ function Admin() {
   const [filter, setFilter] = useState("All");
   const [search, setSearch] = useState("");
 
-  const API = "http://localhost:8000/api/complaints";
+
+  const API = "https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app//api/complaints";
 
   // Check admin login
   useEffect(() => {

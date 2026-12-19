@@ -5,7 +5,10 @@ function Student() {
 const [category, setCategory] = useState("");
 const [description, setDescription] = useState("");
 
-const API = "http://localhost:8000/api/complaints";
+
+
+const API = "https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app//api/complaints"; 
+
 
 const submitComplaint = async (e) => {
 e.preventDefault();

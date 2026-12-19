@@ -15,8 +15,10 @@ e.preventDefault();
 
 try {
   const response = await fetch(
-    "http://localhost:8000/api/students/register",
-    {
+
+    // "https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app//api/students/register",
+"https://college-complaint-system-k2lw-fq5sper5l-pavankushwaha-engineer.vercel.app//api/students/register",    {
+
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -51,7 +53,7 @@ try {
 
 return ( <div className="auth-page"> <form className="auth-card" onSubmit={register} autoComplete="off"> <h1>Student Registration</h1>
 
-```
+
     <input
       type="text"
       placeholder="Student Name"
