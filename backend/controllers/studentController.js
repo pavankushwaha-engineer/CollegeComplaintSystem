@@ -135,10 +135,12 @@ const loginStudent = async (req, res) => {
     });
 
   } catch (error) {
-    res.status(500).json({
-      message: "Login failed",
-    });
-  }
+  console.log("REGISTER ERROR:", error);
+
+  res.status(500).json({
+    message: error.message,
+  });
+}
 };
 
 module.exports = { registerStudent,loginStudent };
