@@ -46,11 +46,13 @@ const registerStudent = async (req, res) => {
       },
     });
 
-  } catch (error) {
+  }  catch (error) {
+    console.log("REGISTER ERROR:", error);
+
     res.status(500).json({
-      message: "Registration failed",
+        message: error.message,
     });
-  }
+}
 };
 
 // Student Registration

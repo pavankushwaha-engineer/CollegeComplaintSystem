@@ -44,8 +44,9 @@ try {
   } else {
     alert(data.message);
   }
-} catch (error) {
-  alert("Server connection failed");
+}  catch (error) {
+  console.log("REGISTER FRONTEND ERROR:", error);
+  alert(error.message);
 }
 
 
