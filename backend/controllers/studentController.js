@@ -134,12 +134,9 @@ const loginStudent = async (req, res) => {
       },
     });
 
-  } catch (error) {
-  console.log("REGISTER ERROR:", error);
-
-  res.status(500).json({
-    message: error.message,
-  });
+  } catch(error){
+    console.log("REGISTER ERROR:", error);
+    res.status(500).json({message:error.message});
 }
 };
 
